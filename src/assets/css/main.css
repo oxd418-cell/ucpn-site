@@ -209,10 +209,10 @@ footer{border-top:1px solid var(--line);padding-block:26px 40px}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:8px 32px;flex-wrap:wrap;font-size:16px}
 /* логотип грантодавця в підвалі на кожній сторінці */
 .fsupport{display:flex;flex-wrap:wrap;gap:16px 36px;align-items:flex-end}
-.fsupport li{display:flex;flex-direction:column;align-items:flex-start;gap:6px;max-width:220px}
-.fsupport .mk.logo-img,.fsupport .mk-link{width:auto;justify-content:flex-start}
-.fsupport .mk.logo-img img{object-position:left bottom}
-.fsupport .ps{margin:0;font-size:12px}
+.fsupport li{display:flex;flex-direction:row;align-items:center;gap:14px}
+.fsupport .mk.logo-img,.fsupport .mk-link{width:auto;flex:none;justify-content:flex-start;align-items:center}
+.fsupport .mk.logo-img img{object-position:left center}
+.fsupport .ps{margin:0;font-size:12px;max-width:230px}
 .fsoc{display:flex;gap:28px;flex-wrap:wrap}
 .fsoc a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
 
