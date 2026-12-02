@@ -270,6 +270,7 @@ collections:
               - { name: role, label: Роль, widget: select, default: partner, options: [{ label: "Партнер організації (також на «Про нас»)", value: partner }, { label: "Партнер події (лише на сторінках її подій)", value: event }, { label: Грантодавець, value: grantor }], hint: "Грантодавців сайт показує окремо, у колонці «Підтримка». Партнер події не з'являється на сторінці «Про нас»." }
               - { name: url, label: "Посилання на сайт партнера", widget: string, required: false }
               - { name: logo, label: "Логотип (SVG або PNG з прозорим тлом)", widget: image, required: false }
+              - { name: footer, label: "Показувати внизу кожної сторінки", widget: boolean, default: false, required: false, hint: "Логотип і підпис з'являться в підвалі на всіх сторінках сайту (напр. вимога грантодавця)." }
               - label: "Підпис"
                 name: description
                 widget: object
