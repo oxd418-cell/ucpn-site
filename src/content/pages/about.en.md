@@ -6,11 +6,15 @@ description: Who UCPN is and what it does.
 
 # ![](/assets/uploads/about-team.jpg "UCPN")About Us
 
-**Ukrainian Culture Professionals Network (UCPN)** is an independent initiative supporting grassroots, artist-led, and non-institutional cultural and artistic projects.
+**Ukrainian Culture Professionals Network (UCPN)** is an independent cultural platform supporting artistic initiatives and developing professional connections between Ukrainian and international cultural practitioners.
 
-We are interested in initiatives that emerge through horizontal collaboration between artists, curators, and cultural organisations — outside established institutional structures or at the intersection of different communities and disciplines.
+We believe that cultural development depends not only on the capacity of individual institutions, but also on the connections between people, ideas and independent initiatives.
 
-UCPN brings people and projects together, creates space for collaboration, and supports artistic practices that raise questions, engage with complex subjects, and do not always fit into conventional formats.
+We work with artists, curators, cultural managers and independent organisations, combining our own programming with practical support for partner initiatives. Our work encompasses project development, fundraising, organisational support and international collaboration.
+
+UCPN is grounded in the principles of horizontal collaboration, artistic autonomy and international solidarity.
+
+We see the development of UCPN as inseparable from strengthening a cultural environment in which independent initiatives can emerge, grow and bring their own ideas to life.
 
 ## Areas of Focus
 
