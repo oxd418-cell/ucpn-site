@@ -3,11 +3,15 @@ key: kinder-album
 status: scheduled
 start: '2026-10-14'
 end: ''
-category: event
-title: 'Як художники кодують сенс в образі: творча майстерня з Kinder Album'
-summary: Творча майстерня з художницею Kinder Album для дітей і підлітків — підопічних фонду «Шанс на зміну».
-lead: ''
-format: Творча майстерня
+category: practice
+title: Як художники кодують сенс в образі
+summary: Kinder Album пропонує учасникам дослідити, як художній образ може вміщувати різні, іноді суперечливі сенси. У центрі
+  практики є свобода інтерпретації, експеримент із художньою мовою та можливість створити власне висловлювання без наперед
+  визначеного результату.
+lead: Kinder Album пропонує учасникам дослідити, як художній образ може вміщувати різні, іноді суперечливі сенси. У центрі
+  практики є свобода інтерпретації, експеримент із художньою мовою та можливість створити власне висловлювання без наперед
+  визначеного результату.
+format: Партисипативна практика
 within: UCPN Social
 direction: Artists Working with Trauma and Healing
 time: ''
@@ -24,54 +28,64 @@ schedule: []
 involved: ''
 registrationUrl: ''
 photoDownload: false
-image: /assets/uploads/events/kinder-album/cover.jpg
-imageAlt: Учасники майстерні слухають художницю Kinder Album
+image: /assets/uploads/redesign/kinder-trimmed.jpg
+imageAlt: Учасники досліджують живопис разом із Kinder Album
 imageFocus: center
 partners:
 - chance-for-change
 - 3-6-9
 - fonds-podium-kunsten
 gallery:
-- image: /assets/uploads/events/kinder-album/01.jpg
+- image: /assets/uploads/redesign/kinder-artist-demo.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/kinder-album/02.jpg
+    uk: Kinder Album демонструє аркуш учасникам
+    en: Kinder Album presenting a sheet to the group
+- image: /assets/uploads/redesign/kinder-shared-practice.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/kinder-album/03.jpg
+    uk: Мисткиня працює разом з учасником за столом
+    en: The artist working alongside a participant at a table
+- image: /assets/uploads/redesign/kinder-artist-table.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/kinder-album/04.jpg
+    uk: Kinder Album працює з матеріалами для живопису
+    en: Kinder Album working with painting materials
+- image: /assets/uploads/redesign/kinder-participant-working.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/kinder-album/05.jpg
+    uk: Учасник самостійно працює за столом
+    en: A participant working independently at a table
+- image: /assets/uploads/redesign/kinder-painting-01.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/kinder-album/06.jpg
+    uk: Барвиста робота з темною центральною формою
+    en: A colourful painting with a dark central form
+- image: /assets/uploads/redesign/kinder-painting-02.jpg
   alt:
-    uk: ''
-    en: ''
+    uk: Робота з рожевими й зеленими органічними формами
+    en: A painting with pink and green organic forms
+- image: /assets/uploads/redesign/kinder-painting-detail.jpg
+  alt:
+    uk: Деталь живописного мотиву з червоною квіткою
+    en: Detail of a painted red flower motif
+- image: /assets/uploads/redesign/kinder-painting-03.jpg
+  alt:
+    uk: Живописна робота в червоних, синіх і чорних тонах
+    en: Painting in red, blue and black
+- image: /assets/uploads/redesign/kinder-painting-04.jpg
+  alt:
+    uk: Живописна робота з вигнутими синіми й помаранчевими площинами
+    en: Painting with curved fields of blue and orange
 results: ''
 documentation: []
 videoUrl: ''
 artist:
   name: Kinder Album
-  bio: "Kinder Album — українська художниця, яка створює авторські фотокниги про дитинство. Кожен альбом — це цілісна історія: перші усмішки, щирі емоції та найцінніші миті, зібрані так, щоб до них хотілося повертатися знову і знову. Вона перетворює звичайні родинні світлини на візуальну розповідь, що зберігає пам’ять про дитинство."
+  bio: 'Kinder Album — українська художниця, яка створює авторські фотокниги про дитинство. Кожен альбом — це цілісна історія:
+    перші усмішки, щирі емоції та найцінніші миті, зібрані так, щоб до них хотілося повертатися знову і знову. Вона перетворює
+    звичайні родинні світлини на візуальну розповідь, що зберігає пам’ять про дитинство.'
   photo: /assets/uploads/events/kinder-album/artist.jpg
   instagram: ''
+displayDate: 14 жовтня 2026
+cardDate: 14 жовт 2026
 ---
 
-14 жовтня Ukrainian Culture Professionals Network (UCPN) організувала творчу майстерню з українською художницею Kinder Album для дітей та підлітків, які пережили вимушене переміщення та складні життєві обставини. Учасниками зустрічі стали підопічні фонду «Шанс на зміну».
+У співпраці з фондом «Шанс на зміну» Kinder Album працювала з дітьми й підлітками, які зазнали переміщення. Разом учасники досліджували, як використовувати метафору в художній мові, перетворювати емоцію на образ і розповідати про почуття без слів.
 
-Воркшоп відбувся в межах програмного напряму UCPN **Artists Working with Trauma and Healing**, присвяченого можливостям мистецтва для роботи з особистими переживаннями, емоціями та досвідом війни.
-
-Під час майстерні учасники разом із художницею досліджували, як працює метафора в мистецтві, як перетворити емоцію на образ і як розповісти про власні почуття без слів.
-
-Спираючись на особисті історії, спостереження та спільні обговорення, діти створювали власні малюнки, експериментували з образами та шукали індивідуальні способи висловлювання.
-
-Для UCPN ця зустріч стала прикладом того, як безпосередня взаємодія із сучасними художниками може відкривати нові можливості для самовираження, рефлексії та спілкування серед дітей, чий досвід позначений війною.
+Спираючись на особистий досвід, обмін думками та діалог, учасники та учасниці створили власні картини.

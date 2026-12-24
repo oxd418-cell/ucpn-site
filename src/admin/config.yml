@@ -31,11 +31,15 @@ collections:
     sortable_fields: [start, title]
     fields:
       - { name: key, label: "Адреса сторінки (латиницею, без пробілів)", widget: string, i18n: duplicate, pattern: ["^[a-z0-9-]+$", "Лише малі латинські літери, цифри й дефіси"], hint: "Напр. kinder-album. Після публікації не змінюйте — це адреса сторінки назавжди." }
-      - { name: status, label: "Статус дати", widget: select, i18n: duplicate, default: scheduled, options: [{ label: "Дата відома", value: scheduled }, { label: "Буде анонсовано", value: tba }, { label: "У розробці", value: development }], hint: "Якщо дата ще невідома, оберіть «Буде анонсовано»." }
+      - { name: status, label: "Статус дати", widget: select, i18n: duplicate, default: scheduled, options: [{ label: "Дата відома", value: scheduled }, { label: "Буде анонсовано", value: tba }, { label: "У розробці", value: development }, { label: "Завершено", value: completed }], hint: "Якщо дата ще невідома, оберіть «Буде анонсовано»." }
       - { name: start, label: "Дата початку", widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", picker_utc: true, required: false, i18n: duplicate, hint: "Коли дата мине, подія сама перейде у «Минулі». Сторінка залишиться за тією ж адресою." }
       - { name: end, label: "Дата завершення (якщо подія кілька днів)", widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", picker_utc: true, required: false, i18n: duplicate }
       - { name: category, label: "Категорія", widget: select, i18n: duplicate, options: [{ label: "Події", value: event }, { label: "Мистецькі практики", value: practice }, { label: "Перформанси", value: performance }, { label: "Публікації", value: publication }, { label: "Розмови", value: conversation }] }
       - { name: title, label: "Назва", widget: string, i18n: true }
+      - { name: displayDate, label: "Період (як текст, необов’язково)", widget: string, required: false, i18n: true }
+      - { name: cardDate, label: "Коротка дата для картки", widget: string, required: false, i18n: true }
+      - { name: homeSummary, label: "Короткий текст проєкту у фокусі", widget: text, required: false, i18n: true }
+      - { name: urban, label: "Міська інтервенція", widget: boolean, default: false, required: false, i18n: duplicate }
       - { name: summary, label: "Короткий опис (для картки та Google)", widget: text, required: false, i18n: true, hint: "1–2 речення." }
       - { name: lead, label: "Вступ на сторінці події", widget: text, required: false, i18n: true }
       - { name: format, label: "Формат (напр. Воркшоп, зустріч)", widget: string, required: false, i18n: true }
@@ -170,6 +174,17 @@ collections:
         multiple: true
         required: false
         i18n: duplicate
+      - { name: sourceUrl, label: "Посилання на оригінальну публікацію", widget: string, required: false, i18n: duplicate }
+      - { name: displayDate, label: "Дата для відображення", widget: string, required: false, i18n: true }
+      - { name: expected, label: "Очікуваний термін публікації", widget: string, required: false, i18n: true }
+      - { name: seriesOrder, label: "Порядок есею у серії (1–6, якщо входить до серії)", widget: number, value_type: int, required: false, i18n: duplicate }
+      - { name: dialogue, label: "Номер тематичного діалогу", widget: number, value_type: int, required: false, i18n: duplicate }
+      - { name: essayContext, label: "Контекст есею", widget: text, required: false, i18n: true }
+      - { name: translationKind, label: "Статус англомовного тексту", widget: select, options: [original, translation, draft, forthcoming], required: false, i18n: true }
+      - { name: cardSummary, label: "Короткий опис публікації на головній", widget: text, required: false, i18n: true }
+      - { name: seriesPartner, label: "Партнер і редактор серії", widget: text, required: false, i18n: true }
+      - { name: seriesNote, label: "Примітка про публікації", widget: text, required: false, i18n: true }
+      - { name: dialogueTitles, label: "Заголовки тематичних діалогів", widget: list, required: false, i18n: true, field: { name: title, label: Назва, widget: string } }
       - label: "Тексти серії (для есеїв)"
         name: texts
         widget: list
@@ -198,6 +213,24 @@ collections:
       - { name: description, label: "Опис для Google", widget: text, required: false, i18n: true }
       - { name: body, label: Текст, widget: markdown, required: false, i18n: true }
 
+      - { name: aboutHeadline, label: "Головний заголовок", widget: string, required: false, i18n: true }
+      - { name: aboutLead, label: "Вступ", widget: text, required: false, i18n: true }
+      - { name: aboutText, label: "Місія (абзац 1)", widget: text, required: false, i18n: true }
+      - { name: aboutText2, label: "Місія (абзац 2)", widget: text, required: false, i18n: true }
+      - { name: focusTitle, label: "Заголовок напрямів", widget: string, required: false, i18n: true }
+      - { name: practiceTitle, label: "Заголовок підтримки", widget: string, required: false, i18n: true }
+      - { name: practiceText, label: "Опис підтримки", widget: text, required: false, i18n: true }
+      - { name: pilotTitle, label: "Заголовок пілотної програми", widget: string, required: false, i18n: true }
+      - { name: pilotText, label: "Опис пілотної програми", widget: text, required: false, i18n: true }
+      - name: focus
+        label: Напрями діяльності
+        widget: list
+        required: false
+        i18n: true
+        fields:
+          - { name: heading, label: Назва, widget: string }
+          - { name: description, label: Опис, widget: text }
+
   # ---------------- НАЛАШТУВАННЯ ----------------
   - name: settings
     label: Налаштування
@@ -215,6 +248,22 @@ collections:
             name: description
             widget: object
             fields: [{ name: uk, label: "Українською", widget: text }, { name: en, label: English, widget: text }]
+          - name: homeStatement
+            label: "Заголовок головної сторінки"
+            widget: object
+            required: false
+            fields: [{ name: uk, label: Українською, widget: text, required: false }, { name: en, label: English, widget: text, required: false }]
+          - name: homeDetail
+            label: "Вступ головної сторінки"
+            widget: object
+            required: false
+            fields: [{ name: uk, label: Українською, widget: text, required: false }, { name: en, label: English, widget: text, required: false }]
+          - name: programmeIntro
+            label: "Вступ програми"
+            widget: object
+            required: false
+            fields: [{ name: uk, label: Українською, widget: text, required: false }, { name: en, label: English, widget: text, required: false }]
+          - { name: featuredKey, label: "Ключ проєкту у фокусі", widget: string, required: false }
           - { name: url, label: "Адреса сайту (https://...)", widget: string }
           - { name: basePath, label: "Підкаталог (зазвичай порожньо)", widget: string, required: false }
           - { name: email, label: "Пошта", widget: string, required: false }

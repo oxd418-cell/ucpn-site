@@ -1,44 +1,45 @@
 partners:
-  - id: fonds-podium-kunsten
-    role: grantor
-    name: Fonds Podiumkunsten
-    url: https://fondspodiumkunsten.nl/en
-    logo: /assets/uploads/FPK Logo Black.svg
-    footer: true
-    description:
-      uk: Проєкт UCPN реалізується за підтримки Нідерландського фонду перформативних мистецтв (Performing Arts Fund NL).
-      en: The UCPN project is supported by the Performing Arts Fund NL
-  - id: mnozhyna-foundation
-    role: grantor
-    name: Фундація Множина
-    nameEn: Mnozhyna Foundation
-    url: https://mnozhyna.foundation/
-    logo: /assets/uploads/111.png
-    description:
-      uk: Грантова підтримка UCPN
-      en: Grant support for UCPN
-  - id: 3-6-9
-    role: partner
-    name: 3.6.9 Gallery and Store
-    url: https://www.instagram.com/3.6.9spacekyiv/
-    logo: /assets/uploads/Logo-horizontal.svg
-    description:
-      uk: Логістичний та фінансовий партнер
-      en: Logistical and financial partner
-  - id: chance-for-change
-    role: event
-    name: Фонд «Шанс на зміну»
-    nameEn: Chance for Change Foundation
-    url: https://www.instagram.com/shans_na_zminy/
-    logo: /assets/uploads/logos/chance-for-change.png
-    description:
-      uk: ''
-      en: ''
-  - id: otf
-    role: event
-    name: OTF
-    url: https://otf.one/
-    logo: /assets/uploads/logos/otf.png
-    description:
-      uk: ''
-      en: ''
+- id: fonds-podium-kunsten
+  role: grantor
+  name: Fonds Podiumkunsten
+  url: https://fondspodiumkunsten.nl/en
+  logo: /assets/uploads/redesign/fonds.svg
+  footer: true
+  description:
+    uk: Проєкт UCPN реалізується за підтримки Нідерландського фонду перформативних
+      мистецтв (Performing Arts Fund NL).
+    en: The UCPN project is supported by the Performing Arts Fund NL
+- id: mnozhyna-foundation
+  role: grantor
+  name: Фундація Множина
+  nameEn: Mnozhyna Foundation
+  url: https://mnozhyna.foundation/
+  logo: /assets/uploads/redesign/mnozhyna.png
+  description:
+    uk: Грантова підтримка UCPN
+    en: Grant support for UCPN
+- id: 3-6-9
+  role: partner
+  name: 3.6.9 Gallery and Store
+  url: https://www.instagram.com/3.6.9spacekyiv/
+  logo: /assets/uploads/Logo-horizontal.svg
+  description:
+    uk: Логістичний та фінансовий партнер
+    en: Logistical and financial partner
+- id: chance-for-change
+  role: event
+  name: Фонд «Шанс на зміну»
+  nameEn: Chance for Change Foundation
+  url: https://www.instagram.com/shans_na_zminy/
+  logo: /assets/uploads/logos/chance-for-change.png
+  description:
+    uk: ''
+    en: ''
+- id: otf
+  role: event
+  name: OTF
+  url: https://otf.one/
+  logo: /assets/uploads/logos/otf.png
+  description:
+    uk: ''
+    en: ''
