@@ -3,11 +3,15 @@ key: albina-yaloza
 status: scheduled
 start: '2026-10-22'
 end: ''
-category: event
-title: 'Лінорит як практика пам''яті та рефлексії: майстерня з Альбіною Ялозою для ветеранів'
-summary: Майстерня лінориту з художницею Альбіною Ялозою для ветеранів і ветеранок із OTF.
-lead: ''
-format: Творча майстерня
+category: practice
+title: Лінорит як практика пам’яті та рефлексії
+summary: Особиста історія стає відправною точкою художнього процесу. Через роботу з ліноритом учасники переводять власні спогади
+  й асоціації в образи, залишаючись авторами їхніх інтерпретацій. Індивідуальний творчий процес водночас стає досвідом колективної
+  взаємодії.
+lead: Особиста історія стає відправною точкою художнього процесу. Через роботу з ліноритом учасники переводять власні спогади
+  й асоціації в образи, залишаючись авторами їхніх інтерпретацій. Індивідуальний творчий процес водночас стає досвідом колективної
+  взаємодії.
+format: Партисипативна практика
 within: UCPN Social
 direction: Artists Working with Trauma and Healing
 time: ''
@@ -24,66 +28,58 @@ schedule: []
 involved: ''
 registrationUrl: ''
 photoDownload: false
-image: /assets/uploads/events/albina-yaloza/cover.jpg
-imageAlt: Валик з фарбою над лінорит-матрицею
+image: /assets/uploads/redesign/linocut-oct-trimmed.png
+imageAlt: Учасники друкують власні ліногравюри
 imageFocus: center
 partners:
-- otf
 - 3-6-9
 - fonds-podium-kunsten
 gallery:
-- image: /assets/uploads/events/albina-yaloza/01.jpg
+- image: /assets/uploads/redesign/albina-oct-detail-3.jpeg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/albina-yaloza/02.jpg
+    uk: Альбіна Ялоза під час роботи з ліноритом
+    en: Albina Yaloza working during the linocut session
+- image: /assets/uploads/redesign/oct-roller.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/albina-yaloza/03.jpg
+    uk: Руки наносять фарбу валиком на дощечку
+    en: Hands rolling ink onto a linocut block
+- image: /assets/uploads/redesign/oct-press.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/albina-yaloza/04.jpg
+    uk: Перенесення зображення на папір
+    en: Pressing an image onto paper
+- image: /assets/uploads/redesign/oct-prints-table.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/albina-yaloza/05.jpg
+    uk: Розкладені на столі свіжі відбитки
+    en: Fresh impressions laid out on the table
+- image: /assets/uploads/redesign/oct-print-01.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/albina-yaloza/06.jpg
+    uk: Лінорит із фігурою зі спини
+    en: Linocut print with a figure seen from behind
+- image: /assets/uploads/redesign/oct-print-02.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/albina-yaloza/07.jpg
+    uk: Лінорит із вітрильником
+    en: Linocut print depicting a sailboat
+- image: /assets/uploads/redesign/oct-print-03.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/albina-yaloza/08.jpg
+    uk: Абстрактний лінорит із переплетенням ліній
+    en: Abstract linocut with interlocking lines
+- image: /assets/uploads/redesign/oct-print-04.jpg
   alt:
-    uk: ''
-    en: ''
-- image: /assets/uploads/events/albina-yaloza/09.jpg
-  alt:
-    uk: ''
-    en: ''
+    uk: Геометрична ліногравюра
+    en: Geometric linocut composition
 results: ''
 documentation: []
 videoUrl: ''
 artist:
   name: Альбіна Ялоза
-  bio: Українська художниця, що працює переважно в техніці лінориту. У своїй творчості поєднує графічний мінімалізм із масштабними сакральними та біблійними мотивами, переосмислюючи архаїчні релігійні сюжети засобами сучасного мистецтва.
+  bio: Українська художниця, що працює переважно в техніці лінориту. У своїй творчості поєднує графічний мінімалізм із масштабними
+    сакральними та біблійними мотивами, переосмислюючи архаїчні релігійні сюжети засобами сучасного мистецтва.
   photo: /assets/uploads/events/albina-yaloza/artist.jpg
   instagram: ''
+displayDate: 22 жовтня 2026
+cardDate: 22 жовт 2026
 ---
 
-22 жовтня Ukrainian Culture Professionals Network (UCPN) організувала творчу майстерню з українською художницею Альбіною Ялозою для ветеранів і ветеранок із OTF.
+Під час спільної практики лінориту з ветеранами та ветеранками учасники осмислювали особисті асоціації, вирізали зображення на лінолеумі й спостерігали за появою кожного відбитка.
 
-Подія відбулася в межах програмного напряму UCPN **Artists Working with Trauma and Healing**, який досліджує можливості мистецтва для осмислення особистого досвіду, роботи з пам'яттю та емоційної рефлексії.
-
-Альбіна запропонувала учасникам звернутися до речей, подій та образів, які мають для них особливе значення, і спробувати втілити їх у техніці лінориту.
-
-Кожен учасник розробив власний ескіз, переніс його на лінолеум, вирізав зображення та створив друкований відбиток. Особливою частиною майстерні став процес друку: створення кожного відбитка перетворювалося на спільну дію, за якою спостерігали та до якої долучалися інші учасники.
-
-Зустріч продемонструвала, як художня практика може створювати простір для осмислення особистих спогадів і переживань без необхідності висловлювати їх словами. Для UCPN важливо підтримувати саме такі формати, у яких мистецтво стає приводом для діалогу, взаємодії та формування нових зв'язків.
+З кожної дощечки надрукували два відбитки. Один залишився в автора чи авторки, а другий разом з оригінальною дощечкою передбачено для майбутнього благодійного продажу.

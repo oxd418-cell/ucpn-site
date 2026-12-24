@@ -1,29 +1,29 @@
 ---
 key: on-artistic-practice-and-community
 type: essay
-status: ''
+status: published
 published: 2026-10-01
-title: 'Announcement. Introducing UCPN’s First Project: An Essay Series in Dialogue'
-summary: Three pairs of Ukrainian and international authors will develop a series of essays exploring culture during and after the war. UCPN’s first project focuses on dialogue, collaboration, and the creation of new professional connections.
-image: /assets/uploads/Dialogue in Ink.png
-imageAlt: Black-and-white prints on a wooden table
+title: Angels of History
+summary: Angels of History brings together Ukrainian and international authors in three thematic dialogues on culture during
+  and after war. The authors approach a shared question from distinct experiences and artistic perspectives. The series is
+  as much about the professional relationships formed through writing together as it is about the texts themselves.
+image: /assets/uploads/redesign/prints.jpg
+imageAlt: Black and white printed artworks
 imageFocus: full
 period: ''
 where: ''
 format: ''
 texts: []
+seriesPartner: Edited by Volodymyr Sheiko and published in partnership with Ukrainska Pravda, one of Ukraine’s leading independent
+  media outlets.
+seriesNote: 'The original publications are available in Ukrainian. Publication status as of 22 December 2026: four essays
+  published, one forthcoming.'
+dialogueTitles:
+- Art, destruction and the future
+- Generations shaped by war
+- The language of war
+cardSummary: Essays bring Ukrainian and international voices into conversation about culture, memory and the experience of
+  war.
 ---
 
-UCPN’s first project is a series of essays developed through conversations between Ukrainian and international cultural practitioners.
-
-The project will bring together three pairs of authors, each exploring a distinct topic related to culture during and after the war. Rather than contributing separate texts to a collective publication, the authors will work as interlocutors, developing their ideas through dialogue, shared reflection, and an exchange of perspectives.
-
-The choice of this format reflects one of UCPN’s central ideas: meaningful cultural collaboration begins with connections between people, their experiences, and their different ways of understanding the world.
-
-For UCPN, the value of this project lies not only in the essays themselves, but also in the professional relationships and conversations that emerge through their creation.
-
-Our role is to facilitate these encounters, provide space for collaboration, and bring the resulting conversations to a wider audience.
-
-This first project is deliberately modest in scale, but it represents the approach we hope to develop through UCPN: creating opportunities for people to meet, exchange ideas, and initiate collaborations that can continue beyond individual projects.
-
-**The first essays and their authors will be announced soon.**
+Angels of History brings together Ukrainian and international authors in three thematic dialogues on culture during and after war. The authors approach a shared question from distinct experiences and artistic perspectives. The series is as much about the professional relationships formed through writing together as it is about the texts themselves.

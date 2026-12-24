@@ -4,7 +4,8 @@ fullName:
   en: Ukrainian Culture Professionals Network
 description:
   uk: Події, мистецькі практики, розмови та публікації в Україні й за її межами.
-  en: Events, artistic practices, conversations and publications across Ukraine and beyond.
+  en: Events, artistic practices, conversations and publications across Ukraine and
+    beyond.
 url: https://ucpn.net
 basePath: ''
 email: info.ucpn@gmail.com
@@ -13,38 +14,59 @@ focusCount: 8
 address:
   uk: м. Київ, вул. Стрілецька, 24, Україна
   en: 24 Striletska Street, Kyiv, Ukraine
-ogImage: /assets/uploads/hero_print.jpg
+ogImage: /assets/uploads/redesign/rose-art.png
 legal:
   name: ''
   code: ''
   address: ''
 team:
-  - name:
-      uk: Гнат Забродський
-      en: Hnat Zabrodskyy
-    role:
-      uk: Засновник
-      en: Founder
-    bio:
-      uk: Юрист і культурний менеджер. Засновник UCPN. Працює над розвитком організації та горизонтальним мережуванням, реалізацією системних програм та залученням фінансування.
-      en: Lawyer and cultural manager. Founder of UCPN. Focuses on organisational development, building horizontal networks, implementing long-term programmes, and securing funding.
-    photo: /assets/uploads/1212112121212.jpg
-    instagram: ''
-  - name:
-      uk: Євген Грицай
-      en: Yevhen Hrytsai
-    role:
-      uk: Проєктний координатор
-      en: Project coordinator
-    bio: null
-    photo: /assets/uploads/112121.jpg
-    instagram: ''
-  - name:
-      uk: Максим Гамулець
-      en: Maksym Hamulets
-    role:
-      uk: Юрист, менеджер спеціальних проєктів
-      en: Legal officer, special project's manager
-    bio: null
-    photo: /assets/uploads/12312312312312.jpg
-    instagram: ''
+- name:
+    uk: Гнат Забродський
+    en: Hnat Zabrodskyy
+  role:
+    uk: Засновник
+    en: Founder
+  bio:
+    uk: Юрист і культурний менеджер. Засновник UCPN. Працює над розвитком організації
+      та горизонтальним мережуванням, реалізацією системних програм та залученням
+      фінансування.
+    en: Lawyer and cultural manager. Founder of UCPN. Focuses on organisational development,
+      building horizontal networks, implementing long-term programmes, and securing
+      funding.
+  photo: /assets/uploads/redesign/team-hnat.jpg
+  instagram: ''
+- name:
+    uk: Євген Грицай
+    en: Yevhen Hrytsai
+  role:
+    uk: Проєктний координатор
+    en: Project coordinator
+  bio: null
+  photo: /assets/uploads/redesign/team-yevhen.jpg
+  instagram: ''
+- name:
+    uk: Максим Гамулець
+    en: Maksym Hamulets
+  role:
+    uk: Юрист, менеджер спеціальних проєктів
+    en: Legal officer, special projects manager
+  bio: null
+  photo: /assets/uploads/redesign/team-maksym.jpg
+  instagram: ''
+homeStatement:
+  uk: Культура розвивається через зв’язки.
+  en: Culture grows through connections.
+homeDetail:
+  uk: Ми створюємо їх між людьми, мистецькими практиками та незалежними ініціативами
+    в Україні й за її межами.
+  en: We build them between people, artistic practices and independent initiatives
+    in Ukraine and beyond.
+programmeIntro:
+  uk: Наша програма поєднує митців і різні спільноти через партисипативні та перформативні
+    практики. Ми працюємо в публічному просторі та різних соціальних контекстах, досліджуючи,
+    як художній процес може відкривати розмову про пам’ять, війну та спільний досвід.
+  en: Our programme brings artists and communities together through participatory
+    and performative practices. We work in public space and across different social
+    contexts, exploring how artistic processes can open conversations about memory,
+    war and shared experience.
+featuredKey: confessions

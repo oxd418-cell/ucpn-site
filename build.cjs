@@ -64,6 +64,7 @@ function loadCollection(name) {
     if (!m) continue;
     const { fm, body } = parseMd(path.join(dir, f));
     const item = Object.assign({}, fm, { key: String(fm.key || m[1]), lang: m[2], file: f });
+    item.body = body;
     item.html = body.trim() ? marked.parse(body) : '';
     items.push(item);
   }
@@ -185,7 +186,7 @@ async function build() {
   // контент
   const events = loadCollection('events').map((e) => {
     e.start = dateStr(e.start); e.end = dateStr(e.end);
-    e.status = ['scheduled', 'tba', 'development'].indexOf(e.status) >= 0 ? e.status : (e.start ? 'scheduled' : 'tba');
+    e.status = ['scheduled', 'tba', 'development', 'completed'].indexOf(e.status) >= 0 ? e.status : (e.start ? 'scheduled' : 'tba');
     if (e.status === 'scheduled' && !e.start) { warn(`${e.file}: статус «scheduled», але немає дати початку — показано як «буде анонсовано»`); e.status = 'tba'; }
     if (CATEGORIES.indexOf(e.category) < 0) { warn(`${e.file}: невідома категорія «${e.category}», використано «event»`); e.category = 'event'; }
     e.title = e.title || e.key;
@@ -252,7 +253,25 @@ async function build() {
   pubs.forEach((p) => add(R.pbUrl(p.lang, p.key), () => R.publicationPage(p)));
   pages.forEach((pg) => add(`/${pg.lang}/${pg.key}/`, () => R.textPage(pg)));
 
-  for (const [p, fn] of plan) writeOut(p, fn());
+  // Render the approved editorial design with the existing CMS data.
+  const B = require('./lib/redesign.cjs')(S, pages);
+  for (const l of LANGS) {
+    add(`/${l}/collaborations/`, () => B.render(l, 'collaborations'));
+    add(`/${l}/arts-in-harmony/`, () => B.render(l, 'arts-in-harmony'));
+  }
+  for (const [p, fn] of plan) {
+    const m = p.match(/^\/(uk|en)\/(.*)$/);
+    if (!m) { writeOut(p, fn()); continue; }
+    const l = m[1]; const k = m[2].replace(/\/$/, '');
+    let route = k || 'home';
+    if (k.startsWith('events/')) route = 'project-' + k.slice(7);
+    if (k.startsWith('publications/')) route = 'essay-' + k.slice(13);
+    if (k === 'publications/on-artistic-practice-and-community') {
+      writeOut(p, B.render(l, 'publications', `/${l}/publications/`)); continue;
+    }
+    if (['home','programme','publications','contact','about','collaborations','arts-in-harmony'].includes(route) || route.startsWith('project-') || route.startsWith('essay-')) writeOut(p, B.render(l, route));
+    else writeOut(p, fn());
+  }
   events.filter(R.canCal).forEach((e) => writeOut(R.evUrl(e.lang, e.key) + 'event.ics', R.ics(e)));
   writeOut('/index.html', R.root());
   writeOut('/404.html', R.notFound());
